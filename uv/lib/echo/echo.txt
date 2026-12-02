@@ -4583,7 +4583,7 @@ enchancement
 empeoplement
 enchanted
 eschara
-eunuchise
+eunuchise 1
 euthycomic
 extraregular 1
 encephalola
