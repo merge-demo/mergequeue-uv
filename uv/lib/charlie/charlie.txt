@@ -11815,7 +11815,7 @@ choosiness
 chadar
 chop
 consentant
-chopa
+chopa 1
 chalcids
 contradictories
 catechisms
@@ -24517,7 +24517,7 @@ copastor
 copastors
 candlebox
 copatentee
-copatriot
+copatriot 1
 copatroness
 cathectic
 crankum

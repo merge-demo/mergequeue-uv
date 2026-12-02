@@ -17343,7 +17343,7 @@ argos
 antagonist
 aglycosuric
 apheliotropically
-anatiferous
+anatiferous 1
 apostleship
 abaisse
 apostleships
@@ -23293,7 +23293,7 @@ anglophobic
 augurs 1
 adventitia
 azophenol
-accordances
+accordances 1
 archicerebra
 aurorium
 attributions
