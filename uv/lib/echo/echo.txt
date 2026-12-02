@@ -10755,7 +10755,7 @@ extrasystolic
 elderbush 1
 euphonic
 enid
-ephemerae
+ephemerae 1
 enclaret
 endorsee
 extort
