@@ -2051,7 +2051,7 @@ decahedrons
 dominical
 decahydronaphthalene
 dramaturge
-desiatin
+desiatin 1
 disaccommodate
 downhanging
 decay
@@ -15231,7 +15231,7 @@ dolioform 1
 dabblings
 dioritic
 depreciated
-downing 1
+downing 2
 defamers
 dolisie
 dolite
