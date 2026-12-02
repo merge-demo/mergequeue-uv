@@ -1894,7 +1894,7 @@ debouche
 disbench
 disconcertingness
 digladiator
-discourse
+discourse 1
 debouchment
 diarial 1
 debout 1
