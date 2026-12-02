@@ -17468,7 +17468,7 @@ cobbs
 carabins
 characterize
 calixtin
-categorematically
+categorematically 1
 crowning
 cobdenite 1
 cobelief
