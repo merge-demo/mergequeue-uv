@@ -9671,7 +9671,7 @@ gascons
 gowaned
 gorgonaceous
 globalist
-gruelers
+gruelers 1
 glossography
 graphologies
 griphe
@@ -10736,7 +10736,7 @@ gustfully
 guaycuru
 groundlessly
 gypsyisms
-gnomonological
+gnomonological 1
 galloot
 garnish
 gournard
