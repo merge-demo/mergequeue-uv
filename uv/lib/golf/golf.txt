@@ -5920,7 +5920,7 @@ gewgawish
 grackle
 grogshops
 goofs
-gambirs
+gambirs 1
 glamourizer
 gluepot
 gimballed
