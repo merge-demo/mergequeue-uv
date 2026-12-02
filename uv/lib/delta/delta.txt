@@ -1897,7 +1897,7 @@ digladiator
 discourse
 debouchment
 diarial 1
-debout 1
+debout 2
 deervetch
 donging
 denticulated
