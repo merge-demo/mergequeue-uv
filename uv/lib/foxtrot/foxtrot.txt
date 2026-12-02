@@ -7514,7 +7514,7 @@ fullface
 forebode
 frictionlessness
 fest 1
-forebodes 1
+forebodes 2
 forebody
 frostweed
 flaser
