@@ -79,7 +79,7 @@ balanite
 ballfield
 babelize
 beshlik
-babels
+babels 1
 belinda
 botrytis
 bulwarks
@@ -6549,7 +6549,7 @@ becolor
 berated
 bushful
 berates
-blastospheric
+blastospheric 1
 balnibarbi
 berattle
 bakehead
