@@ -2128,7 +2128,7 @@ favours
 foddered
 fellatrice
 fluoresage
-floruit
+floruit 1
 frigate
 fletch
 faujdar
@@ -11257,7 +11257,7 @@ flagellants
 frumaryl
 filibusterer
 fenks
-felly
+felly 1
 finbacks
 forrit
 funster
