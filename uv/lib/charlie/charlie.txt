@@ -25751,7 +25751,7 @@ corrigiola
 corrival
 corrivality
 craniologist
-corrivalry
+corrivalry 1
 corrivalship
 corrivate
 corrivation
