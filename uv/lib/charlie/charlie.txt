@@ -16708,7 +16708,7 @@ crimpling
 clots
 clottage
 chaconne
-clotted
+clotted 1
 cyanus
 carts
 consonantalized
