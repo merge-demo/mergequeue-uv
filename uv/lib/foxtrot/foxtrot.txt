@@ -977,7 +977,7 @@ fusion
 fardelet
 futtah
 fleshhood
-famelic
+famelic 1
 friarbird
 fares
 feats
@@ -4937,7 +4937,7 @@ frenetic 1
 formly
 fchar
 fluidised
-foining
+foining 1
 fluoresced
 forsooth
 foppishly
