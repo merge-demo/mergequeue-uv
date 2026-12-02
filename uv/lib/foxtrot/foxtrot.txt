@@ -4905,7 +4905,7 @@ flakage
 floggings
 flotsen
 flamboyantism
-funiculi
+funiculi 1
 fascial
 fruitfulness
 fireworkless
