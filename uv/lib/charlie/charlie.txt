@@ -18484,7 +18484,7 @@ cohenite
 cheve
 cohens
 cronk
-curr
+curr 1
 coherence
 cataractal
 coherent
