@@ -3585,7 +3585,7 @@ deganglionate
 dystome 1
 degasify
 duco
-deadlatch
+deadlatch 1
 doubletree
 decussately
 dermatocoptes
