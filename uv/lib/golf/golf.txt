@@ -1074,7 +1074,7 @@ glossic
 gangplows
 geomalic
 gist
-glaucoma
+glaucoma 1
 glor
 gonimous
 gilden
@@ -7125,7 +7125,7 @@ generalia
 gonothecae
 garnett
 gnathostomatous
-grundyism
+grundyism 1
 gamecock
 gorals
 genealogize
