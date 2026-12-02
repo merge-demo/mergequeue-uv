@@ -5654,7 +5654,7 @@ endent
 endocentric 1
 encouraging
 eirene
-epilogation
+epilogation 1
 enforest
 epacme
 enform
