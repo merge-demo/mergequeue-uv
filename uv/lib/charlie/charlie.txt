@@ -12827,7 +12827,7 @@ commonplacer
 calcitestaceous
 camellias
 church
-courageousness
+courageousness 1
 churchcraft
 churches
 chondrocranium
