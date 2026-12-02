@@ -2128,7 +2128,7 @@ favours
 foddered
 fellatrice
 fluoresage
-floruit
+floruit 1
 frigate
 fletch
 faujdar
@@ -6739,7 +6739,7 @@ featherbed
 fluorescent
 forspeaking 1
 flamming
-fittest
+fittest 1
 foiningly
 feasant
 forjudged
