@@ -1650,7 +1650,7 @@ enactors
 eyewashes
 eider
 ectomorphism
-exsecting
+exsecting 1
 enshielding 1
 exanthine
 eiders
