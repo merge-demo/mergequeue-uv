@@ -7818,7 +7818,7 @@ endotoxic
 empest 1
 ectodynamomorphic
 extenuation
-echolalia
+echolalia 1
 exodermis
 empirical
 endopoditic
