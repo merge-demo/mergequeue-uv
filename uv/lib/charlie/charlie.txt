@@ -6034,7 +6034,7 @@ clinkers
 catholicos
 curarize
 coraciiform
-cleg
+cleg 1
 cyanide
 catholyte
 cathouse
