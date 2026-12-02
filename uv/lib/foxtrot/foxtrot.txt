@@ -2636,7 +2636,7 @@ foreshoulder
 figuratively
 fastidious
 frumentation
-familiarisation
+familiarisation 1
 forcipulata
 farmyardy
 fabric
@@ -6841,7 +6841,7 @@ furomonazole
 foliary
 frescoers
 format
-favoringly
+favoringly 1
 foliate
 favourableness
 facemaking
