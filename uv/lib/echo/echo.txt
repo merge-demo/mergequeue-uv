@@ -4917,7 +4917,7 @@ ensured
 es
 entablements
 excisions
-ef
+ef 1
 encumbrance
 extrabureau
 english
@@ -12823,7 +12823,7 @@ embossmen
 extraretinal
 evangelicity
 ensepulchered
-ecanda
+ecanda 1
 edgeways
 excavation
 empacket
