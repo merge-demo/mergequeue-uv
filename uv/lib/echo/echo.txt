@@ -916,7 +916,7 @@ exampled 1
 exegesist
 epilogistic
 enteritidis
-echinoids
+echinoids 1
 extropical
 encapsulating 1
 escalation
