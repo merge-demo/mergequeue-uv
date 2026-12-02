@@ -3414,7 +3414,7 @@ bastardism
 blather
 bastardized
 bastardizes
-bastardliness 1
+bastardliness 2
 birimose
 bullfoot
 biophysically
