@@ -5261,7 +5261,7 @@ anapterygotous
 alingual
 anticlinal
 anapophysial
-ammonifier
+ammonifier 1
 affine
 anteporch
 amidist
@@ -15388,7 +15388,7 @@ antisepticised
 antilift
 achlamydeous
 autopsy
-atoner
+atoner 1
 axiomatize
 antilysin
 anther
