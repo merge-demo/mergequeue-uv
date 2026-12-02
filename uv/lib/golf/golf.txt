@@ -389,7 +389,7 @@ galant
 galanthus
 guilery
 ganymedes
-gains 1
+gains 2
 goys
 glassiest
 goalposts
