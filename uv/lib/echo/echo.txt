@@ -7086,7 +7086,7 @@ enlinked
 enshell
 entoiling
 enunciability
-etymologer
+etymologer 1
 euphemous
 ebonising
 eleemosynar 1
@@ -7116,7 +7116,7 @@ excerpting
 envelope
 exurbanites
 envelopments
-endpaper
+endpaper 1
 envelops
 euphorbiaceous
 enduing
