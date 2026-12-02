@@ -66,7 +66,7 @@ garoo
 gentlemanize
 greffe
 gorcrow
-gloiosiphonia
+gloiosiphonia 1
 gandum
 graftproof
 galliums
@@ -2841,7 +2841,7 @@ glassite
 gifture
 geolinguistics
 grandpap
-gentrices
+gentrices 1
 gryph
 gayment
 gamodesmy
