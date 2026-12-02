@@ -1941,7 +1941,7 @@ guttiness
 galopades
 glorifiers
 galliards
-gauffered 1
+gauffered 2
 grayfishes
 groundwave
 garvie
