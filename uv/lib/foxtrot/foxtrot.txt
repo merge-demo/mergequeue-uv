@@ -2859,7 +2859,7 @@ faddish
 feltyfare
 fisty
 finable
-foresails
+foresails 1
 figworm
 flurry
 fungid
