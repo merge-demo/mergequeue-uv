@@ -7715,7 +7715,7 @@ deeded
 devilishness 1
 darshana
 displaceable
-devility
+devility 1
 deprotestantize
 daurna
 devilize
