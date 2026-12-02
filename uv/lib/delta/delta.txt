@@ -712,7 +712,7 @@ dancalite
 duro
 dopester
 diatom
-deadmelt
+deadmelt 1
 danceability
 danceable 1
 demoniacs
