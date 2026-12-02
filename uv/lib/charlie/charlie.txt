@@ -15856,7 +15856,7 @@ cledgy
 calibrator
 currishness
 cleech
-cuadra
+cuadra 1
 circumscrive
 closures
 circumclude
@@ -22036,7 +22036,7 @@ conflagrations
 climatologists
 conflagrative
 cokey
-conflagratory
+conflagratory 1
 curtseys
 conflate
 canellaceae
