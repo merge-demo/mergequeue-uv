@@ -20359,7 +20359,7 @@ chattelship
 comoedus
 comolecule
 carbonite
-crassness
+crassness 1
 cuirass
 comose
 comourn
