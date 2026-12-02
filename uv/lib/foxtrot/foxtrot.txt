@@ -6739,7 +6739,7 @@ featherbed
 fluorescent
 forspeaking 1
 flamming
-fittest
+fittest 1
 foiningly
 feasant
 forjudged
