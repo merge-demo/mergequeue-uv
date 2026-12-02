@@ -11549,7 +11549,7 @@ defassa 1
 discommoned
 dextrinase
 detective
-dcolletage
+dcolletage 1
 denationalised
 downland
 desorbs
