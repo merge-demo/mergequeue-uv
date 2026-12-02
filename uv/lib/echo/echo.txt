@@ -1950,7 +1950,7 @@ empathically
 enthelmintha
 endict
 exarchateship
-elementalist
+elementalist 1
 ejaculatory
 erdvark
 elishah
@@ -12823,7 +12823,7 @@ embossmen
 extraretinal
 evangelicity
 ensepulchered
-ecanda
+ecanda 1
 edgeways
 excavation
 empacket
